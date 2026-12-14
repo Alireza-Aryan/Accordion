@@ -1,16 +1,59 @@
-# React + Vite
+# Accordion Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive accordion component built with React. This project demonstrates state management, conditional styling, and reusable components.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Expand and collapse accordion sections.
+- Display content by clicking on each section.
+- Automatically close the previously opened section when another one is selected.
+- Close an open section by clicking on it again.
+- Reusable accordion item components.
+- Interactive icons using Heroicons.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** – Building the user interface.
+- **JavaScript (ES6+)** – Application logic and interactions.
+- **CSS** – Styling and layout.
+- **Heroicons** – Accordion arrow icons.
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal (usually `http://localhost:5173`).
+
+## Available Scripts
+
+| Command           | Description                       |
+| ----------------- | --------------------------------- |
+| `npm run dev`     | Starts the development server     |
+| `npm run build`   | Builds the project for production |
+| `npm run preview` | Previews the production build     |
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   └── Accordion.jsx
+├── App.jsx
+└── main.jsx
+```
